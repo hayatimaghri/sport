@@ -1,0 +1,200 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    line-height: 1.6;
+    
+}
+
+main {
+    flex: 1;
+}
+header {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    background: #0d1b2a;
+    padding: 15px 60px;
+}
+
+/* logo */
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* nav links */
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    position: relative;
+    transition: 0.3s;
+}
+
+/* hover */
+nav a:hover {
+    color: #3aa6d0;
+}
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    background: #0d1b2a;
+    padding: 15px 40px;
+    border-bottom: 4px solid #333;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+.navbar ul li {
+    margin-left: 15px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 80px; 
+    gap: 40px;
+    margin-bottom: 0;
+}
+
+.hero-text {
+    width: 70%;
+    text-align: left;
+}
+
+.hero-text h1 {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.hero-text p {
+    color: #333;
+}
+
+.hero-image {
+    width: 50%;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 500px;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: #007BFF;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+/* Intro */
+.intro {
+    padding: 0px 80px; 
+    margin-top: 0;
+}
+
+/* Articles */
+.articles {
+    padding: 10px 10px;
+}
+.grid{
+    display: flex;
+    gap: 10px;
+}
+/* Cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); 
+    gap: 10px;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    padding: 15px;
+    background: white;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100px; 
+    height: 150px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+/* Article détail */
+.article-detail img{
+    width: 70%;
+}
+.article-detail {
+    padding: 30px;
+    text-align: center;
+    
+}
+
+.article-detail ul {
+    text-align: left;
+    display: inline-block;
+}
+
+
+/* Footer */
+footer {
+    text-align: center;
+    background: #808080;
+    color: white;
+    padding: 15px;
+}
+
+/* Responsive */
+@media(max-width:768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text,
+    .hero-image {
+        width: 100%;
+    }
+}
